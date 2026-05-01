@@ -216,3 +216,31 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ============================================
+# Datathon - Large data files (do NOT push)
+# ============================================
+# Raw data from Kaggle (too large for GitHub)
+data/*.csv
+customers.csv
+geography.csv
+inventory.csv
+order_items.csv
+orders.csv
+payments.csv
+products.csv
+promotions.csv
+returns.csv
+reviews.csv
+sales.csv
+sales_test.csv
+shipments.csv
+web_traffic.csv
+master_df.csv
+output_finance.csv
+output_forecasting.csv
+output_marketing.csv
+
+# Keep submission files
+!submission/submission.csv
+!submission/sample_submission.csv
